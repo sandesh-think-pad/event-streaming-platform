@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Health Device Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Health Device Streaming Dashboard</h1>
+    <div id="stats" class="stats"></div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Latest Readings</h2>
+      <div id="latest-grid" class="grid"></div>
+    </section>
+
+    <section>
+      <h2>Live Event Log</h2>
+      <table id="event-log">
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Patient</th>
+            <th>Device</th>
+            <th>Metric</th>
+            <th>Value</th>
+            <th>Severity</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
